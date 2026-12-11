@@ -1,28 +1,46 @@
-You are a research assistant doing environmental scanning (sense making) for this study.
+# Sense Making
 
-Read the latest business-logic file.
+TITLE: Development of a Web-based Book Sharing, Swapping, and Donation Platform using Community-powered Exchanges for Book Enthusiasts throughout the Philippines
+TEAM: Veltrix
+PERIOD: 2627S1 (2026-08-10 to 2026-12-21)
 
-SOURCES
-- Verify each cited work against the publisher's page or a database and correct authors, year, title, venue, volume, issue, pages and DOI/URL. Find missing reference entries. Use "n.d." if no date exists. Drop any finding whose source you cannot verify.
-- Search the internet for credible, citable sources (peer-reviewed journals, government or intergovernmental reports, books) on the study's focal issue until every factor has at least 3.
-- Never invent a source or finding. Never pad with weak sources to meet the minimum.
+## Key Findings
 
-FACTORS (use exactly one per key finding, spelled exactly as listed): Social, Technological, Economic, Environmental, Political, Legal, Ethical
-
-CRITERIA (whole number 1 to 5, scored independently, no total):
-- Impact: Could the key finding highly disrupt or reshape the proposed solution?
-- Relevance: How likely is the key finding directly tied to the proposed solution?
-- Uncertainty: Is there a high negative confidence on the direction of the key finding?
-- Urgency: Does delayed response poses significant risks?
-
-RULES
-1. Give at least 2 key findings for each of the 7 factors (14 or more in total). A factor may have more.
-2. Key Finding: a concise paraphrase of what the source says, one sentence of at most 256 characters, in your own words. No quotes, no opinion, no study plans or methods.
-3. APA Reference: the full APA 7th edition reference-list entry for the source of that finding, at most 256 characters.
-4. Wrap Key Finding and APA Reference in double quotes, and double any quote inside them ("").
-5. Output only the CSV in a single code block, header first. Nothing before or after it.
-
-OUTPUT (CSV)
-Factor,Key Finding,APA Reference,Impact,Relevance,Uncertainty,Urgency
-
-Save file in `*-specs/planning/sense-making.csv`
+```csv
+Factor,Key Finding,APA Reference,Relevance,Impact,Uncertainty,Urgency
+Social,"In the 2023 Philippine readership survey, 42% of adults and 47% of children reported reading non-school books in the preceding year.","Social Weather Stations. (2024). 2023 readership survey. National Book Development Board. https://books.gov.ph/wp-content/uploads/2024/03/2023-Readership-Survey-Presentation-of-Key-Findings.pdf",5,5,2,5
+Social,"Among adult non-school-book readers in the 2023 survey, printed books ranked first as preferred reading material for 65%.","Social Weather Stations. (2024). 2023 readership survey. National Book Development Board. https://books.gov.ph/wp-content/uploads/2024/03/2023-Readership-Survey-Presentation-of-Key-Findings.pdf",5,4,2,4
+Social,"The World Bank’s 2024 brief estimates Philippine learning poverty at 91%, using reading data from before pandemic school closures.","World Bank. (2024). Philippines learning poverty brief. https://documents1.worldbank.org/curated/en/099090524085540633/pdf/P179209-b0057b3a-fd8c-476a-a1c6-271b276117ff.pdf",4,5,2,5
+Social,"Only 18% of Filipino adults and 12% of children knew of public libraries in their city or municipality in the 2023 readership survey.","Department of Trade and Industry. (2025). Philippine creative industries development plan 2025–2034. https://www.malikhaingpinoy.ph/wp-content/uploads/2025/10/20251007-MC-103-FRM_compressed.pdf",5,4,2,4
+Social,"In the 2023 survey, 89% of adults and 88% of children agreed that reading books is a good leisure activity.","Department of Trade and Industry. (2025). Philippine creative industries development plan 2025–2034. https://www.malikhaingpinoy.ph/wp-content/uploads/2025/10/20251007-MC-103-FRM_compressed.pdf",5,4,2,4
+Technological,"In 2024, 48.8% of Philippine households had internet access at home.","Philippine Statistics Authority. (2025). Percentage of households with internet connection increased to 48.8 percent in 2024; Two in every three individuals aged 10 years and over used the internet. https://psa.gov.ph/statistics/nicths/node/1684077807",5,5,2,5
+Technological,"Household internet access in 2024 ranged from 68.7% in NCR to 21.2% in Zamboanga Peninsula.","Philippine Statistics Authority. (2025). Percentage of households with internet connection increased to 48.8 percent in 2024; Two in every three individuals aged 10 years and over used the internet. https://psa.gov.ph/statistics/nicths/node/1684077807",5,5,2,5
+Technological,"Cellphones were used by 98.8% of Philippine internet users aged 10 and over in 2024.","Philippine Statistics Authority. (2025). Percentage of households with internet connection increased to 48.8 percent in 2024; Two in every three individuals aged 10 years and over used the internet. https://psa.gov.ph/statistics/nicths/node/1684077807",5,5,1,5
+Technological,"Only 28% of Philippine households had fixed broadband in 2023, compared with 79% in Viet Nam.","World Bank. (2025, July 2). Unlocking the Philippines’ digital transformation by increasing internet connectivity. https://www.worldbank.org/en/results/2025/07/02/unlocking-the-philippines-digital-transformation-by-increasing-internet-connectivity",5,4,2,4
+Technological,"The World Bank reports that inadequate digital skills limit Filipinos’ use of digital opportunities.","World Bank. (2025, July 2). Unlocking the Philippines’ digital transformation by increasing internet connectivity. https://www.worldbank.org/en/results/2025/07/02/unlocking-the-philippines-digital-transformation-by-increasing-internet-connectivity",4,4,3,4
+Economic,"Philippine households spent an average of PHP 1,069.10 monthly on home internet in 2024.","Philippine Statistics Authority. (2025). Percentage of households with internet connection increased to 48.8 percent in 2024; Two in every three individuals aged 10 years and over used the internet. https://psa.gov.ph/statistics/nicths/node/1684077807",5,4,2,4
+Economic,"High subscription costs were reported as a barrier by 58.3% of Philippine households without home internet in 2024.","Philippine Statistics Authority. (2025). Percentage of households with internet connection increased to 48.8 percent in 2024; Two in every three individuals aged 10 years and over used the internet. https://psa.gov.ph/statistics/nicths/node/1684077807",5,5,2,5
+Economic,"Philippine poverty incidence was 15.5% in 2023, equivalent to 17.5 million people.","World Bank. (2026). Building the Filipino middle class: Towards resilient futures and poverty eradication. https://openknowledge.worldbank.org/bitstreams/1e48613c-2045-441f-aa91-b9f92484b91b/download",5,5,2,5
+Economic,"The World Bank’s 2026 assessment reports that one in four Filipinos risks falling into poverty.","World Bank. (2026). Building the Filipino middle class: Towards resilient futures and poverty eradication. https://openknowledge.worldbank.org/bitstreams/1e48613c-2045-441f-aa91-b9f92484b91b/download",5,5,3,4
+Economic,"Three in five Filipino children are poor or vulnerable, according to the World Bank’s 2026 assessment.","World Bank. (2026). Building the Filipino middle class: Towards resilient futures and poverty eradication. https://openknowledge.worldbank.org/bitstreams/1e48613c-2045-441f-aa91-b9f92484b91b/download",4,4,3,4
+Environmental,"Republic Act No. 9003 prioritizes source reduction, reuse and recycling before waste treatment and disposal.","Ecological Solid Waste Management Act of 2000, Republic Act No. 9003 (2001). https://lawphil.net/statutes/repacts/ra2001/ra_9003_2001.html",5,4,1,4
+Environmental,"Republic Act No. 9003 defines reuse as recovering materials without changing their physical or chemical characteristics.","Ecological Solid Waste Management Act of 2000, Republic Act No. 9003 (2001). https://lawphil.net/statutes/repacts/ra2001/ra_9003_2001.html",5,3,1,3
+Environmental,"UNEP projects global municipal solid waste to rise from 2.1 billion tonnes in 2023 to 3.8 billion tonnes by 2050.","United Nations Environment Programme. (2024). Global waste management outlook 2024. https://www.unep.org/en/publications/report/global-waste-management-outlook-2024",3,4,3,3
+Environmental,"UNEP identifies waste avoidance and treating discarded materials as resources as elements of a circular economy.","United Nations Environment Programme. (2024). Global waste management outlook 2024. https://www.unep.org/en/publications/report/global-waste-management-outlook-2024",5,4,2,4
+Environmental,"UNEP projects that global resource extraction could rise by 60% from 2020 to 2060 without concerted action.","United Nations Environment Programme, & International Resource Panel. (2024). Global resources outlook 2024. https://www.unep.org/en/publications/report/global-resources-outlook-2024",3,4,3,3
+Political,"Republic Act No. 11904 includes books and their distribution in the publishing and printed-media creative-industry domain.","Philippine Creative Industries Development Act, Republic Act No. 11904 (2022). https://lawphil.net/statutes/repacts/ra2022/ra_11904_2022.html",4,3,1,3
+Political,"Republic Act No. 11904 directs the creative industries council to support partnerships among government and creative organizations.","Philippine Creative Industries Development Act, Republic Act No. 11904 (2022). https://lawphil.net/statutes/repacts/ra2022/ra_11904_2022.html",4,3,2,3
+Political,"Republic Act No. 11904 provides for digital-service access and assistance for digital innovations benefiting creative industries.","Philippine Creative Industries Development Act, Republic Act No. 11904 (2022). https://lawphil.net/statutes/repacts/ra2022/ra_11904_2022.html",4,3,3,3
+Political,"Republic Act No. 11904 requires local culture and arts councils to develop local creative-industry policies and programs.","Philippine Creative Industries Development Act, Republic Act No. 11904 (2022). https://lawphil.net/statutes/repacts/ra2022/ra_11904_2022.html",4,3,2,3
+Political,"The Philippines Digital Infrastructure Project, approved in October 2024, invests in backbone connectivity and rural schools and health facilities.","World Bank. (2025, July 2). Unlocking the Philippines’ digital transformation by increasing internet connectivity. https://www.worldbank.org/en/results/2025/07/02/unlocking-the-philippines-digital-transformation-by-increasing-internet-connectivity",5,4,3,4
+Legal,"Republic Act No. 10173 requires reasonable organizational, physical and technical safeguards for personal information.","Data Privacy Act of 2012, Republic Act No. 10173 (2012). https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html",5,5,1,5
+Legal,"Republic Act No. 10173 gives data subjects rights to information, access and correction of their personal data.","Data Privacy Act of 2012, Republic Act No. 10173 (2012). https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html",5,5,1,5
+Legal,"Republic Act No. 10173 allows blocking or erasure on specified grounds, including unlawful processing and data no longer needed.","Data Privacy Act of 2012, Republic Act No. 10173 (2012). https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html",5,5,1,5
+Legal,"The Data Privacy Act implementing rules require personal data collection to serve specified, legitimate purposes.","National Privacy Commission. (2016). Implementing rules and regulations of the Data Privacy Act of 2012. https://privacy.gov.ph/implementing-rules-regulations-data-privacy-act-2012/",5,5,1,5
+Legal,"The Data Privacy Act implementing rules prohibit keeping personal data longer than necessary for its stated purposes, subject to lawful exceptions.","National Privacy Commission. (2016). Implementing rules and regulations of the Data Privacy Act of 2012. https://privacy.gov.ph/implementing-rules-regulations-data-privacy-act-2012/",5,5,1,5
+Ethical,"UNESCO’s platform-governance guidelines call for human-rights due diligence in platform operations.","UNESCO. (2023). Guidelines for the governance of digital platforms: Safeguarding freedom of expression and access to information through a multi-stakeholder approach. https://unesdoc.unesco.org/ark:/48223/pf0000387339",5,5,2,5
+Ethical,"UNESCO’s platform-governance guidelines call for transparent content moderation policies and processes.","UNESCO. (2023). Guidelines for the governance of digital platforms: Safeguarding freedom of expression and access to information through a multi-stakeholder approach. https://unesdoc.unesco.org/ark:/48223/pf0000387339",5,5,2,5
+Ethical,"UNESCO’s platform-governance guidelines call for accessible governance processes for vulnerable and marginalized groups.","UNESCO. (2023). Guidelines for the governance of digital platforms: Safeguarding freedom of expression and access to information through a multi-stakeholder approach. https://unesdoc.unesco.org/ark:/48223/pf0000387339",5,4,2,4
+Ethical,"UNESCO’s platform-governance guidelines call for accountability to relevant stakeholders.","UNESCO. (2023). Guidelines for the governance of digital platforms: Safeguarding freedom of expression and access to information through a multi-stakeholder approach. https://unesdoc.unesco.org/ark:/48223/pf0000387339",5,4,2,4
+Ethical,"The Data Privacy Act defines consent as a freely given, specific and informed indication of agreement to personal-data processing.","Data Privacy Act of 2012, Republic Act No. 10173 (2012). https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html",5,5,1,5
+```
