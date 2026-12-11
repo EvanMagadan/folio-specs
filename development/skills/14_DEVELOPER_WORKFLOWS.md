@@ -16,6 +16,6 @@ Miss → implementing against `...` placeholders creates an untestable feature a
 
 ## Before release
 
-Follow the branch gates in 10 and the tag rules in `folio-specs/git-guidelines.md`.
+Follow the branch gates in 10 and the tag rules in `folio-specs/development/git-guidelines.md`.
 
 After each workflow, add what surprised you to `INBOX.md`.

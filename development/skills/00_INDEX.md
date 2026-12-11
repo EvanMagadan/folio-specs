@@ -26,4 +26,4 @@ Add rough discoveries to `INBOX.md`; include evidence and what breaks without th
 
 ## Changelog
 
-- 2026-11-19 — Created the initial baseline from `folio-specs/business-logic-v1.0.md`, repository instructions, and empty repository inventories.
+- 2026-11-19 — Created the initial baseline from `folio-specs/analysis/business-logic-v1.0.md`, repository instructions, and empty repository inventories.

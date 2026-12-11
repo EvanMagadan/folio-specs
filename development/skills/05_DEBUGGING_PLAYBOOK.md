@@ -7,7 +7,7 @@
 ## First checks
 
 1. Confirm the failing repository and read its `AGENTS.md`.
-2. Compare the behavior with `business-logic-v1.0.md`, especially the role/access and privacy rules.
+2. Compare the behavior with `folio-specs/analysis/business-logic-v1.0.md`, especially the role/access and privacy rules.
 3. Check the API/client contract in `folio-specs`; no generated contract exists yet.
 4. Reproduce with Guest and each authenticated role before changing authorization.
 

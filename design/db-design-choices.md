@@ -362,7 +362,7 @@ Folio uses two version sequences for server schema artifacts:
   Miss → treating a snapshot as a small migration can overwrite or omit changes that an older
   environment still needs.
 
-The first MVP full snapshot is `db-schema/v1.0.0.sql`. The snapshot and migration version are
+The first MVP full snapshot is `design/db-schema/v1.0.0.sql`. The snapshot and migration version are
 independent artifacts even when they share the same initial version number. Every schema artifact
 must state its target PostgreSQL/Supabase service and preserve the server-only `id` versus global
 `uuid` distinction.

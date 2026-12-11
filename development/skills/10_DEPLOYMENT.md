@@ -2,7 +2,7 @@
 
 **Purpose:** Record the release gates and current deployment gap.
 
-**Confidence note:** verified against `folio-specs/git-guidelines.md` on 2026-11-19; no build or deployment pipeline exists.
+**Confidence note:** verified against `folio-specs/development/git-guidelines.md` on 2026-11-19; no build or deployment pipeline exists.
 
 ## Required order
 

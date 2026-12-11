@@ -9,7 +9,7 @@
 - Follow the local `AGENTS.md` in each repository.
 - Explain non-obvious guards with the failure they prevent; otherwise future maintainers may remove a necessary privacy or compatibility check.
 - Never commit secrets; name environment variables, never their values.
-- Use the required commit format from `folio-specs/git-guidelines.md`: `scope: Imperative summary`, with a 50-character summary limit.
+- Use the required commit format from `folio-specs/development/git-guidelines.md`: `scope: Imperative summary`, with a 50-character summary limit.
 
 ## Unverified
 

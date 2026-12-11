@@ -2,7 +2,7 @@
 
 **Purpose:** Establish the intended system boundary before implementation begins.
 
-**Confidence note:** inferred from `folio-specs/business-logic-v1.0.md` on 2026-11-19; no implementation exists to confirm it.
+**Confidence note:** inferred from `folio-specs/analysis/business-logic-v1.0.md` on 2026-11-19; no implementation exists to confirm it.
 
 ## Model
 
@@ -15,7 +15,7 @@ Folio is intended to provide Web and Android clients backed by an API and a data
 | `folio-web` | Web client | None exists |
 | `folio-android` | Android client | None exists |
 | `folio-api` | API/database boundary | None exists |
-| `folio-specs` | Product and engineering specifications | `business-logic-v1.0.md` |
+| `folio-specs` | Product and engineering specifications | `folio-specs/analysis/business-logic-v1.0.md` |
 
 Expected flow: client → Google authentication → API authorization → persisted data → aggregated/reporting views. The API, schema, and authorization boundaries must be designed before implementation.
 

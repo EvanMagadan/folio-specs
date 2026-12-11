@@ -2,7 +2,7 @@
 
 **Purpose:** Make privacy and authorization requirements actionable.
 
-**Confidence note:** verified against the security layer requirement in `business-logic-v1.0.md` on 2026-11-19; controls are not implemented.
+**Confidence note:** verified against the security layer requirement in `folio-specs/analysis/business-logic-v1.0.md` on 2026-11-19; controls are not implemented.
 
 ## Threat model baseline
 
