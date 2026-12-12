@@ -65,6 +65,7 @@ Handle safety reports: Resolve safety report,Resolve report as content hidden,Ba
 Handle safety reports: Resolve safety report,Resolve report as listing removed,Back-end,Authorized operator confirms the listing removed outcome,System Administrator / Administrator / Moderator
 Handle safety reports: Resolve safety report,Resolve report as account restricted,Back-end,Authorized operator confirms the account restricted outcome,System Administrator / Administrator / Moderator
 Handle safety reports: Resolve safety report,Resolve report as escalated,Back-end,Authorized operator confirms the escalated outcome,System Administrator / Administrator / Moderator
+Handle safety reports: Resolve safety report,Hide reported message,Back-end,Authorized operator confirms content hidden for a reported message,System Administrator / Administrator / Moderator
 Handle safety reports: Check safety permission,,,,
 Manage personal information,Read published privacy information,Back-end,User requests the published privacy information,Guest / Contributor
 Manage personal information: Request account deletion,Request own account deletion,Back-end,Contributor confirms account deletion,Contributor
@@ -75,6 +76,9 @@ Review operational aggregates: Suppress small groups,,,,
 Operate community and system controls,Change community settings,Back-end,Administrator submits community setting changes,System Administrator / Administrator
 Operate community and system controls,Change security configuration,Back-end,System Administrator submits security setting changes,System Administrator
 Operate community and system controls,Change access controls,Back-end,System Administrator submits an account access change,System Administrator
+Operate community and system controls,Back up application data,Back-end,System Administrator requests a backup,System Administrator
+Operate community and system controls,Restore application data,Back-end,System Administrator submits a backup for restoration,System Administrator
+Operate community and system controls,Apply emergency account restriction,Back-end,System Administrator confirms an emergency account restriction,System Administrator
 Operate community and system controls: Check operator permission,,,,
 
 ## Movement List
@@ -304,6 +308,15 @@ Handle safety reports: Resolve safety report,Resolve report as escalated,Read,Sa
 Handle safety reports: Resolve safety report,Resolve report as escalated,Read,Community and system settings
 Handle safety reports: Resolve safety report,Resolve report as escalated,Write,Safety reports and moderation decisions
 Handle safety reports: Resolve safety report,Resolve report as escalated,Exit,Safety reports and moderation decisions
+Handle safety reports: Resolve safety report,Hide reported message,Entry,Safety reports and moderation decisions
+Handle safety reports: Resolve safety report,Hide reported message,Read,Accounts
+Handle safety reports: Resolve safety report,Hide reported message,Read,Safety reports and moderation decisions
+Handle safety reports: Resolve safety report,Hide reported message,Read,Community and system settings
+Handle safety reports: Resolve safety report,Hide reported message,Read,Private conversations
+Handle safety reports: Resolve safety report,Hide reported message,Write,Safety reports and moderation decisions
+Handle safety reports: Resolve safety report,Hide reported message,Write,Private conversations
+Handle safety reports: Resolve safety report,Hide reported message,Exit,Safety reports and moderation decisions
+Handle safety reports: Resolve safety report,Hide reported message,Exit,Private conversations
 Manage personal information,Read published privacy information,Entry,Community and system settings
 Manage personal information,Read published privacy information,Read,Community and system settings
 Manage personal information,Read published privacy information,Exit,Community and system settings
@@ -351,4 +364,44 @@ Operate community and system controls,Change access controls,Entry,Accounts
 Operate community and system controls,Change access controls,Read,Accounts
 Operate community and system controls,Change access controls,Write,Accounts
 Operate community and system controls,Change access controls,Exit,Accounts
+Operate community and system controls,Back up application data,Entry,Community and system settings
+Operate community and system controls,Back up application data,Read,Accounts
+Operate community and system controls,Back up application data,Read,Community and system settings
+Operate community and system controls,Back up application data,Read,Generalized locations
+Operate community and system controls,Back up application data,Read,Book listings
+Operate community and system controls,Back up application data,Read,Exchange requests
+Operate community and system controls,Back up application data,Read,Private conversations
+Operate community and system controls,Back up application data,Read,User blocks
+Operate community and system controls,Back up application data,Read,Safety reports and moderation decisions
+Operate community and system controls,Back up application data,Exit,Accounts
+Operate community and system controls,Back up application data,Exit,Generalized locations
+Operate community and system controls,Back up application data,Exit,Book listings
+Operate community and system controls,Back up application data,Exit,Exchange requests
+Operate community and system controls,Back up application data,Exit,Private conversations
+Operate community and system controls,Back up application data,Exit,User blocks
+Operate community and system controls,Back up application data,Exit,Safety reports and moderation decisions
+Operate community and system controls,Back up application data,Exit,Community and system settings
+Operate community and system controls,Restore application data,Entry,Accounts
+Operate community and system controls,Restore application data,Entry,Generalized locations
+Operate community and system controls,Restore application data,Entry,Book listings
+Operate community and system controls,Restore application data,Entry,Exchange requests
+Operate community and system controls,Restore application data,Entry,Private conversations
+Operate community and system controls,Restore application data,Entry,User blocks
+Operate community and system controls,Restore application data,Entry,Safety reports and moderation decisions
+Operate community and system controls,Restore application data,Entry,Community and system settings
+Operate community and system controls,Restore application data,Read,Accounts
+Operate community and system controls,Restore application data,Read,Community and system settings
+Operate community and system controls,Restore application data,Write,Accounts
+Operate community and system controls,Restore application data,Write,Generalized locations
+Operate community and system controls,Restore application data,Write,Book listings
+Operate community and system controls,Restore application data,Write,Exchange requests
+Operate community and system controls,Restore application data,Write,Private conversations
+Operate community and system controls,Restore application data,Write,User blocks
+Operate community and system controls,Restore application data,Write,Safety reports and moderation decisions
+Operate community and system controls,Restore application data,Write,Community and system settings
+Operate community and system controls,Restore application data,Exit,Community and system settings
+Operate community and system controls,Apply emergency account restriction,Entry,Accounts
+Operate community and system controls,Apply emergency account restriction,Read,Accounts
+Operate community and system controls,Apply emergency account restriction,Write,Accounts
+Operate community and system controls,Apply emergency account restriction,Exit,Accounts
 ```
