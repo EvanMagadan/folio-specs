@@ -23,39 +23,46 @@ Google identity
 
 ## Process List
 Process,Elementary Processes
-Authenticate users,3
-Authenticate users: Validate authentication action,1
-Authenticate users: End session,1
-Manage accounts and roles,3
-Manage accounts and roles: Check administrative permission,1
-Discover books,3
-Discover books: Filter available books,1
-Manage book listings,4
-Manage book listings: Validate listing changes,1
-Manage book exchanges,9
-Manage book exchanges: Validate exchange action,1
-Manage book exchanges: Accept request,1
-Manage book exchanges: Cancel exchange,1
-Manage book exchanges: Relist cancelled exchange,1
-Manage book exchanges: Complete exchange,1
-Manage book exchanges: Withdraw pending request,1
-Manage book exchanges: Reject pending request,1
-Manage book exchanges: Withdraw listing,1
-Manage book exchanges: Submit book request,1
-Coordinate private exchanges,5
-Coordinate private exchanges: Check conversation access,1
-Coordinate private exchanges: Block unwanted contact,1
-Coordinate private exchanges: Manage conversation preferences,2
-Handle safety reports,3
-Handle safety reports: Submit safety report,1
-Handle safety reports: Resolve safety report,1
-Handle safety reports: Check safety permission,1
-Manage personal information,5
-Manage personal information: Request account deletion,1
-Manage personal information: Request data access or correction,2
-Manage personal information: Administer retention,1
-Review operational aggregates,1
-Review operational aggregates: Suppress small groups,1
-Operate community and system controls,6
-Operate community and system controls: Check operator permission,1
+Authenticate users — Register Contributor profile,1
+Authenticate users — Sign in,1
+Authenticate users: End session — End current session,1
+Manage accounts and roles — Review accounts,1
+Manage accounts and roles — Change account restriction,1
+Manage accounts and roles — Change operational role,1
+Discover books — Browse available listings,1
+Discover books — View listing details,1
+Discover books: Filter available books — Search and filter listings,1
+Manage book listings — Publish listing,1
+Manage book listings — Edit listing,1
+Manage book listings — Remove listing,1
+Manage book exchanges — View exchange state,1
+Manage book exchanges: Accept request — Accept pending request,1
+Manage book exchanges: Cancel exchange — Cancel accepted exchange,1
+Manage book exchanges: Relist cancelled exchange — Relist current cancelled reservation,1
+Manage book exchanges: Complete exchange — Complete accepted exchange,1
+Manage book exchanges: Withdraw pending request — Withdraw pending request,1
+Manage book exchanges: Reject pending request — Reject pending request,1
+Manage book exchanges: Withdraw listing — Withdraw listing,1
+Manage book exchanges: Submit book request — Submit pending request,1
+Coordinate private exchanges — View private conversation,1
+Coordinate private exchanges — Send private text message,1
+Coordinate private exchanges: Block unwanted contact — Block unwanted contact,1
+Coordinate private exchanges: Manage conversation preferences — Update conversation preferences,1
+Handle safety reports — View moderation queue,1
+Handle safety reports: Submit safety report — Report listing,1
+Handle safety reports: Submit safety report — Report message,1
+Handle safety reports: Submit safety report — Report account,1
+Handle safety reports: Resolve safety report — Record report disposition,1
+Handle safety reports: Resolve safety report — Hide reported listing,1
+Handle safety reports: Resolve safety report — Resolve report as listing removed,1
+Handle safety reports: Resolve safety report — Resolve report as account restricted,1
+Handle safety reports: Resolve safety report — Hide reported message,1
+Manage personal information — Read published privacy information,1
+Manage personal information: Request account deletion — Request own account deletion,1
+Manage personal information: Administer retention — Apply approved retention rules,1
+Review operational aggregates — View operational aggregates,1
+Operate community and system controls — Change community settings,1
+Operate community and system controls — Change security configuration,1
+Operate community and system controls — Back up application data,1
+Operate community and system controls — Restore application data,1
 ```
